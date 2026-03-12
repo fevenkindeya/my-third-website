@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bulbula Secondary · Teachers</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css"">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+      <header class="app-header">
+        <div class="logo-area">
+            <i class="fas fa-school"></i>
+            <div class="school-name">
+                <h1>BULBULA SECONDARY</h1>
+                <span>offline · professional</span>
+            </div>
+        </div>
+        <div class="header-actions">
+            <div class="offline-badge">
+                <i class="fas fa-database"></i> <span>offline</span>
+            </div>
+            <label class="theme-switch">
+                <input type="checkbox" id="themeToggle">
+                <span class="slider">
+                    <i class="fas fa-moon"></i>
+                    <i class="fas fa-sun"></i>
+                </span>
+            </label>
+        </div>
+    </header>
+
+    <nav class="nav-tabs">
+        <a href="index.html" class="nav-btn"><i class="fas fa-chart-line"></i> Dashboard</a>
+        <a href="students.html" class="nav-btn"><i class="fas fa-users"></i> Students</a>
+        <a href="teachers.html" class="nav-btn active"><i class="fas fa-chalkboard-user"></i> Teachers</a>
+        <a href="attendance.html" class="nav-btn"><i class="fas fa-clock"></i> Attendance</a>
+        <a href="finance.html" class="nav-btn"><i class="fas fa-coins"></i> Finance</a>
+        <a href="settings.html" class="nav-btn"><i class="fas fa-sliders-h"></i> Settings</a>
+    </nav>
+
+    <main class="main-div">
+        <div class="page-content" id="pageContent">
+            <!-- Dynamic content will be injected by teachers.js -->
+            <h2 class="section-title">👨‍🏫 Teaching Staff</h2>
+            <div class="table-wrapper">
+                <table>
+                    <thead>
+                        <tr><th>Name</th><th>Subject</th><th>Experience</th><th></th></tr>
+                    </thead>
+                    <tbody>
+                        <tr><td>Wondwosen Abebe</td><td>Mathematics</td><td>12 yrs</td><td><button class="btn btn-small">contact</button></td></tr>
+                        <tr><td>Birhane Assefa</td><td>Physics</td><td>8 yrs</td><td><button class="btn btn-small">contact</button></td></tr>
+                        <tr><td>Mahlet Worku</td><td>English</td><td>15 yrs</td><td><button class="btn btn-small">contact</button></td></tr>
+                    </tbody>
+                </table>
+            </div>
+            <h2 class="section-title">🧑‍💼 Support Staff</h2>
+            <div class="person-grid">
+                <div class="person-card"><i class="fas fa-user-tie"></i><h3>Gebre Meskel</h3><p>Librarian</p></div>
+                <div class="person-card"><i class="fas fa-user-tie"></i><h3>Askale Wondimu</h3><p>Secretary</p></div>
+                <div class="person-card"><i class="fas fa-user-tie"></i><h3>Melaku Girma</h3><p>ICT support</p></div>
+            </div>
+        </div>
+    </main>
+
+    <script src="js/main.js"></script>
+    <script src="js/teachers.js"></script>
+</body>
+</html>

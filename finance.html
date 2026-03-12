@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bulbula Secondary · Finance</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="app-header">
+        <div class="logo-area">
+            <i class="fas fa-school"></i>
+            <div class="school-name">
+                <h1>BULBULA SECONDARY</h1>
+                <span>offline · professional</span>
+            </div>
+        </div>
+        <div class="header-actions">
+            <div class="offline-badge">
+                <i class="fas fa-database"></i> <span>offline</span>
+            </div>
+            <label class="theme-switch">
+                <input type="checkbox" id="themeToggle">
+                <span class="slider">
+                    <i class="fas fa-moon"></i>
+                    <i class="fas fa-sun"></i>
+                </span>
+            </label>
+        </div>
+    </header>
+
+    <nav class="nav-tabs">
+        <a href="index.html" class="nav-btn"><i class="fas fa-chart-line"></i> Dashboard</a>
+        <a href="students.html" class="nav-btn"><i class="fas fa-users"></i> Students</a>
+        <a href="teachers.html" class="nav-btn"><i class="fas fa-chalkboard-user"></i> Teachers</a>
+        <a href="attendance.html" class="nav-btn"><i class="fas fa-clock"></i> Attendance</a>
+        <a href="finance.html" class="nav-btn active"><i class="fas fa-coins"></i> Finance</a>
+        <a href="settings.html" class="nav-btn"><i class="fas fa-sliders-h"></i> Settings</a>
+    </nav>
+
+    <main class="main-div">
+        <div class="page-content" id="pageContent">
+            <h2 class="section-title">💰 Financial Overview</h2>
+            <div class="stats-grid">
+                <div class="stat-card"><i class="fas fa-wallet stat-icon"></i><div class="stat-info"><h3>1.2M</h3><p>Total Revenue</p></div></div>
+                <div class="stat-card"><i class="fas fa-credit-card stat-icon"></i><div class="stat-info"><h3>875K</h3><p>Collected Fees</p></div></div>
+                <div class="stat-card"><i class="fas fa-chart-line stat-icon"></i><div class="stat-info"><h3>325K</h3><p>Pending</p></div></div>
+                <div class="stat-card"><i class="fas fa-receipt stat-icon"></i><div class="stat-info"><h3>48</h3><p>Transactions</p></div></div>
+            </div>
+            <div class="table-wrapper">
+                <table>
+                    <tr><th>Date</th><th>Description</th><th>Amount</th><th>Status</th></tr>
+                    <tr><td>2025-03-10</td><td>Tuition fees (12A)</td><td>45,000</td><td><span class="badge success">paid</span></td></tr>
+                    <tr><td>2025-03-09</td><td>Lab fees</td><td>12,500</td><td><span class="badge warning">pending</span></td></tr>
+                    <tr><td>2025-03-08</td><td>Sports kit</td><td>8,200</td><td><span class="badge success">paid</span></td></tr>
+                </table>
+            </div>
+        </div>
+    </main>
+
+    <script src="js/main.js"></script>
+    <script src="js/finance.js"></script>
+</body>
+</html>
